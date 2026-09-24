@@ -13,7 +13,7 @@ Submit a new issue and attach the new card image, and you will become one of our
 <img width="50%" height="50%" alt="Zeta_20260924080942" src="https://github.com/user-attachments/assets/022e4c52-54dd-4143-973a-3872a6491620" /><br>
 
 (2) Take a screenshot of the card image from either “Card Image Store” or “My Card Image” by clicking the fullscreen icon shown in the images.  
-<img width="33%" height="33%" alt="IMG_1079" src="https://github.com/user-attachments/assets/5e01a702-e269-4812-aa96-32ff224cb391" /> <img width="33%" height="33%" alt="IMG_1080" src="https://github.com/user-attachments/assets/3a1c7790-b8e9-41b1-abb2-c3422f33f77d" /> <img width="33%" height="33%" alt="IMG_1081" src="https://github.com/user-attachments/assets/90d942d5-a2e5-40c2-9350-5c2be68ffe78" /><br>
+<img width="32%" height="32%" alt="IMG_1079" src="https://github.com/user-attachments/assets/5e01a702-e269-4812-aa96-32ff224cb391" /> <img width="32%" height="32%" alt="IMG_1080" src="https://github.com/user-attachments/assets/3a1c7790-b8e9-41b1-abb2-c3422f33f77d" /> <img width="32%" height="32%" alt="IMG_1081" src="https://github.com/user-attachments/assets/90d942d5-a2e5-40c2-9350-5c2be68ffe78" /><br>
 
 (3) Run the shortcut and choose the screenshot.  
 
