@@ -10,6 +10,7 @@ Submit a new issue and attach the new card image, and you will become one of our
 
 #### Steps:  
 (1) Create the Shortcut using the settings below. (Assume your screen resolution is 2622×1206 px; adjust X and Y if your screen differs.)  
+<img width="50%" height="50%" alt="Zeta_20260924080942" src="https://github.com/user-attachments/assets/022e4c52-54dd-4143-973a-3872a6491620" /><br>
 
 (2) Take a screenshot of the card image from either “Card Image Store” or “My Card Image” by following the steps shown in the gif.  
 
